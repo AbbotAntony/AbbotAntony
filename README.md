@@ -14,6 +14,7 @@ I work at the meeting point of economics and spatial data science, turning messy
 
 |Project|What it does|
 |-|-|
+|[eac-climate-impact-blindspots](https://github.com/AbbotAntony/eac-climate-impact-blindspots)|Combines EM-DAT, ROUGE and Wikimpacts disaster records for 7 EAC countries, tests them against satellite rainfall and NDVI extremes to find unrecorded events, and maps a Sentinel-1 flood case study in central Tanzania|
 |[tanzania-energy-data](https://github.com/AbbotAntony/tanzania-energy-data)|Scraped, cleaned datasets on Tanzania's natural gas, HFO imports, fuel prices and power generation, with source provenance|
 |[tanzania-gas-news-nlp](https://github.com/AbbotAntony/tanzania-gas-news-nlp)|NLP analysis of Tanzanian news coverage of natural gas: topic models, validated tone and framing|
 |[northern-tanzania-rainfall-ndvi](https://github.com/AbbotAntony/northern-tanzania-rainfall-ndvi)|Rainfall (CHIRPS) and vegetation (MODIS NDVI) trends in Northern Tanzania, 2003–2023, with Google Earth Engine and R|
