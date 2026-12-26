@@ -1,4 +1,4 @@
-## Hi, I'm Abbot Antony 👋 
+Abbot Antony
 
 [![My Resume](https://img.shields.io/badge/My-Resume-critical)](https://abbotantony.github.io/documents/Abbot_Antony_Resume.pdf)
 [![My LinkedIn](https://img.shields.io/badge/My-LinkedIn-blue)](https://www.linkedin.com/in/abbot-antony-b8a307221)
